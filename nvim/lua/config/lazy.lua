@@ -20,9 +20,9 @@ vim.opt.rtp:prepend(lazypath)
 -- This is also a good place to setup other settings (vim.opt)
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
-vim.g.lua_interpreter_path = "/Users/johnwook/.asdf/installs/lua/5.1/bin/lua"
+vim.g.lua_interpreter_path = vim.fn.expand("~/.local/share/mise/shims/lua")
 vim.g.node_host_prog = vim.fn.expand("~/.local/share/mise/shims/neovim-node-host")
-vim.g.python3_host_prog = "/Users/johnwook/.asdf/installs/python/3.13.1/bin/python"
+vim.g.python3_host_prog = vim.fn.expand("~/.local/share/mise/shims/python")
 
 -- Vim settings
 vim.opt.expandtab = true
