@@ -21,7 +21,7 @@ vim.opt.rtp:prepend(lazypath)
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 vim.g.lua_interpreter_path = vim.fn.expand("~/.local/share/mise/shims/lua")
-vim.g.node_host_prog = vim.fn.expand("~/.local/share/mise/shims/neovim-node-host")
+vim.g.node_host_prog = vim.fn.expand("~/.local/share/mise/installs/npm-neovim/latest/node_modules/neovim/bin/cli.js")
 vim.g.python3_host_prog = vim.fn.expand("~/.local/share/mise/shims/python")
 
 -- Vim settings
